@@ -59,31 +59,26 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
   <img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge&logo=windows&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Windows_10%2F11-111111?style=for-the-badge&logo=windows&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/VirtualBox-111111?style=for-the-badge&logo=virtualbox&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Active_Directory-111111?style=for-the-badge&logo=microsoft&logoColor=39FF14"/>
 </p>
 
-<h2>🛠️ Knowledge & Toolkit</h2>
+## 🛠️ Knowledge & Toolkit
 
-**Offensive Security**
-
-<p>
-  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=nmap&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge&logo=bloodhound&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=nmap&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/Burp_Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14">
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=39FF14">
 
-
-**Scripting & Development**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14"/>
-</p>
 
 
 <h2>📂 Featured Projects</h2>
