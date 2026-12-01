@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Banner.png" width="100%" alt="n0hupsec - Cybersecurity"/>
+  <img src="./banner.svg" width="100%" alt="n0hupsec - Cybersecurity"/>
 </p>
 
 <p align="center">
