@@ -74,6 +74,7 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
   <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge&logo=bloodhound&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14"/>
+</p>
 
 
 **Scripting & Development**
