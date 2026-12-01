@@ -3,12 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=850&height=55&lines=CYBERSECURITY+%2F+RED+TEAM;WEB+%26+NETWORK+PENTESTING" alt="Typing SVG"/>
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/mariodiazd/">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14"/>
   </a>
@@ -78,8 +72,7 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
   <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=39FF14">
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14">
   <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=39FF14">
-
-
+</p>
 
 <h2>📂 Featured Projects</h2>
 
@@ -124,13 +117,12 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=n0hupsec&theme=dark_github&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&theme=dark_github&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" width="49%" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&theme=dark_github&layout=compact&langs_count=6&hide=c&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" width="49%" alt="Top Languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" width="65%" alt="GitHub Streak"/>
 </p>
-
 
 <h2 align="center">📡 Connect with me</h2>
 
