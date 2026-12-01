@@ -17,15 +17,17 @@
   </a>
 </p>
 
----
+<br>
 
 <h2>👨‍💻 About me</h2>
 
-Soy Técnico Superior en Sistemas de Telecomunicaciones e Informáticos, con un enfoque actual en **ciberseguridad y seguridad ofensiva**.
+Centrado en **Red Team y seguridad ofensiva**, principalmente en pentesting web y de redes, sistemas Windows y entornos Active Directory.
 
-Mi interés se centra en el pentesting de aplicaciones web y redes, la evaluación de entornos Windows/Active Directory y el desarrollo de herramientas para automatizar tareas de seguridad mediante Python.
+Dedico buena parte de mi tiempo a montar laboratorios, reproducir escenarios de ataque, explorar técnicas de explotación y escalada de privilegios y entender cómo comprometer y evaluar infraestructuras.
 
-Combino formación técnica, laboratorios propios y proyectos prácticos para trasladar los conocimientos a escenarios reales de prueba.
+También desarrollo herramientas y scripts en Python para automatizar tareas de reconocimiento, análisis y pruebas de seguridad.
+
+Aquí documento lo que aprendo, desarrollo y pongo a prueba.
 
 <details>
   <summary><b>More about me</b></summary>
@@ -40,7 +42,7 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
 
 </details>
 
----
+
 
 <h2>🎯 Current focus</h2>
 
@@ -49,7 +51,6 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
 - ⚙️ Python: automatización y desarrollo de herramientas de seguridad.
 - 🧪 Laboratorios propios y documentación de escenarios de auditoría.
 
----
 
 <h2>🖥️ Systems & Lab Environments</h2>
 
@@ -73,7 +74,7 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
   <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge&logo=bloodhound&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge&logoColor=39FF14"/>
   <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14"/>
-</p>
+
 
 **Scripting & Development**
 
@@ -83,7 +84,6 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14"/>
 </p>
 
----
 
 <h2>📂 Featured Projects</h2>
 
@@ -123,22 +123,23 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
   </tr>
 </table>
 
----
 
-<h2>📊 GitHub Statistics</h2>
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=n0hupsec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=n0hupsec&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=n0hupsec&theme=dark_github&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&theme=dark_github&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" width="49%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14"/>
+  <img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" width="65%" alt="GitHub Streak"/>
 </p>
 
----
 
 <h2 align="center">📡 Connect with me</h2>
+
+<br>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mariodiazd/">
@@ -146,9 +147,6 @@ Combino formación técnica, laboratorios propios y proyectos prácticos para tr
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=n0hupsec&color=39FF14&style=flat-square&label=PROFILE+VISITORS"/>
-</p>
 
 <p align="center">
   <samp>LEARN · BUILD · TEST · DOCUMENT</samp>
