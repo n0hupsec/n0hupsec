@@ -103,7 +103,7 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
         rate limiting, Docker y 92 tests automatizados.
       </p>
       <p align="center">
-        <code>Angular</code> <code>Spring Boot</code> <code>Node.js</code> <code>Docker</code>
+        <code>Angular</code> <code>Spring Boot</code> <code>Docker</code>
       </p>
     </td>
   </tr>
