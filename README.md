@@ -12,7 +12,7 @@
 
 <h2>👨‍💻 About me</h2>
 
-Centrado en **Red Team y seguridad ofensiva**, principalmente en pentesting web y de redes, sistemas Windows y entornos Active Directory.
+Centrado en **Red Team y seguridad ofensiva**, principalmente en pentesting web, redes, sistemas Windows y entornos Active Directory.
 
 Dedico buena parte de mi tiempo a montar laboratorios, reproducir escenarios de ataque, explorar técnicas de explotación y escalada de privilegios y entender cómo comprometer y evaluar infraestructuras.
 
