@@ -2,11 +2,6 @@
   <img src="./banner.svg" width="100%" alt="n0hupsec - Cybersecurity"/>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mariodiazd/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14"/></a>
-  <a href="https://github.com/n0hupsec"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=39FF14"/></a>
-</p>
-
 
 <br>
 
@@ -113,13 +108,10 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=n0hupsec&theme=dark_github&show_icons=true&hide_border=true&hide_rank=true&custom_title=n0hupsec%27s%20GitHub%20Stats&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&theme=dark_github&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" width="49%" alt="Top Languages"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" width="65%" alt="GitHub Streak"/>
-</p>
+
 
 <h2 align="center">📡 Connect with me</h2>
 
@@ -127,10 +119,7 @@ Aquí documento lo que aprendo, desarrollo y pongo a prueba.
 
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mariodiazd/"><img src="https://img.shields.io/badge/LET'S_CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14"/></a>
+  <a href="https://www.linkedin.com/in/mariodiazd/"><img src="https://img.shields.io/badge/Linkedin-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14"/></a>
 </p>
 
 
-<p align="center">
-  <samp>LEARN · BUILD · TEST · DOCUMENT</samp>
-</p>
