@@ -55,10 +55,37 @@ flowchart LR
 
 ## Toolbox
 
-- **Offensive:** `Nmap` `Burp Suite` `Metasploit` `BloodHound` `Impacket` `Wireshark`
-- **Systems and lab:** `Kali Linux` `Ubuntu` `Windows Server` `Active Directory` `VirtualBox`
-- **Development:** `Python` `PowerShell` `Bash` `Git` `Docker`
-- **Web:** `Angular` `Spring Boot` `Node.js` `MySQL`
+<p align="center">
+  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=nmap&logoColor=39FF14" alt="Nmap">
+  <img src="https://img.shields.io/badge/Burp_Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=39FF14" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=39FF14" alt="Metasploit">
+  <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge" alt="BloodHound">
+  <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge" alt="Impacket">
+  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14" alt="Wireshark">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=39FF14" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=39FF14" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge" alt="Windows Server">
+  <img src="https://img.shields.io/badge/Active_Directory-111111?style=for-the-badge" alt="Active Directory">
+  <img src="https://img.shields.io/badge/VirtualBox-111111?style=for-the-badge&logo=virtualbox&logoColor=39FF14" alt="VirtualBox">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python">
+  <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=39FF14" alt="Bash">
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=39FF14" alt="Docker">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-111111?style=for-the-badge&logo=angular&logoColor=39FF14" alt="Angular">
+  <img src="https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=39FF14" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" alt="Node.js">
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=39FF14" alt="MySQL">
+</p>
 
 ## Education
 
