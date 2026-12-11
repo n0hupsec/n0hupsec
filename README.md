@@ -1,125 +1,55 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="n0hupsec - Cybersecurity"/>
+  <img src="./banner.svg" width="100%" alt="Mario Diaz — Offensive Security · Red Team · Active Directory">
 </p>
-
-
-<br>
-
-<h2>👨‍💻 About me</h2>
-
-Centrado en **Red Team y seguridad ofensiva**, principalmente en pentesting web, redes, sistemas Windows y entornos Active Directory.
-
-Dedico buena parte de mi tiempo a montar laboratorios, reproducir escenarios de ataque, explorar técnicas de explotación y escalada de privilegios y entender cómo comprometer y evaluar infraestructuras.
-
-También desarrollo herramientas y scripts en Python para automatizar tareas de reconocimiento, análisis y pruebas de seguridad.
-
-Aquí documento lo que aprendo, desarrollo y pongo a prueba.
-
-<details>
-  <summary><b>More about me</b></summary>
-
-  <br>
-
-  - **Background:** Telecomunicaciones, redes y sistemas informáticos.
-  - **Current studies:** Máster enfocado en Red Team e IA aplicada a ciberseguridad.
-  - **Interests:** Offensive Security, Web Pentesting, Network Pentesting y Active Directory.
-  - **Labs:** Entornos Windows, Linux y Active Directory virtualizados.
-  - **Development:** Python, Bash y automatización de tareas de seguridad.
-
-</details>
-
-
-
-<h2>🎯 Current focus</h2>
-
-- 🔍 Web & Network Pentesting.
-- 🏢 Active Directory: enumeración, Kerberos y escalada de privilegios.
-- ⚙️ Python: automatización y desarrollo de herramientas de seguridad.
-- 🧪 Laboratorios propios y documentación de escenarios de auditoría.
-
-
-<h2>🖥️ Systems & Lab Environments</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kali_Linux-111111?style=for-the-badge&logo=kalilinux&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge&logo=windows&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Windows_10%2F11-111111?style=for-the-badge&logo=windows&logoColor=39FF14"/>
-  <img src="https://img.shields.io/badge/Active_Directory-111111?style=for-the-badge&logo=microsoft&logoColor=39FF14"/>
+  <a href="https://www.linkedin.com/in/mariodiazd"><img src="https://img.shields.io/badge/LinkedIn-mariodiazd-161b22?style=flat-square&logo=linkedin&logoColor=39FF14" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Madrid-ES-161b22?style=flat-square" alt="Madrid, España">
+  <img src="https://img.shields.io/badge/Enfoque-Red%20Team-161b22?style=flat-square&labelColor=161b22&color=39FF14" alt="Enfoque: Red Team">
 </p>
 
-## 🛠️ Knowledge & Toolkit
+## Perfil
+
+Técnico en ciberseguridad y telecomunicaciones con foco en seguridad ofensiva: pruebas de penetración web y de redes, y evaluación de entornos Windows y Active Directory. Desarrollo mis propias herramientas en Python y mantengo laboratorios donde reproduzco técnicas de ataque y las documento junto a su detección.
+
+## Áreas de trabajo
+
+| Área | Alcance |
+|---|---|
+| **Pentesting web y de redes** | Reconocimiento, enumeración, explotación y elaboración de informes |
+| **Active Directory** | Enumeración, Kerberos, delegaciones, escalada de privilegios y movimiento lateral |
+| **Desarrollo de herramientas** | Automatización de reconocimiento, análisis y detección en Python |
+| **Laboratorios propios** | Entornos multi-bosque de AD sobre virtualización para practicar y documentar escenarios |
+
+## Proyectos
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [**ssh-shield**](https://github.com/n0hupsec/ssh-shield) | Detector de fuerza bruta SSH para Linux con alertas por webhook, bloqueo automático en nftables (IPv4 e IPv6), honeypot que registra las credenciales probadas y panel de seguimiento en vivo. 53 tests automatizados y análisis de código con CodeQL. | Python · nftables · systemd · GitHub Actions |
+| [**Marketplace-web**](https://github.com/n0hupsec/Marketplace-web) | Aplicación full-stack de gestión comercial, revisada desde el punto de vista de la seguridad: autenticación JWT, protección frente a inyección SQL, limitación de peticiones y 92 tests automatizados. | Angular · Spring Boot · Node.js · MySQL · Docker |
+
+## Stack técnico
+
+| Categoría | Herramientas |
+|---|---|
+| **Seguridad ofensiva** | Nmap · Burp Suite · Metasploit · BloodHound · Impacket · Wireshark |
+| **Sistemas y laboratorio** | Kali Linux · Ubuntu · Windows Server · Active Directory · VirtualBox |
+| **Desarrollo y automatización** | Python · PowerShell · Bash · Git · Docker |
+| **Desarrollo web** | Angular · Spring Boot · Node.js · MySQL |
+
+## Formación
+
+- Máster en Red Team e IA aplicada a la ciberseguridad (en curso)
+- Certificación CRTP, Certified Red Team Professional (en preparación)
+- Bootcamp de desarrollo web full-stack
+
+## Actividad en GitHub
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=nmap&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/Burp_Suite-111111?style=for-the-badge&logo=burpsuite&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/BloodHound-111111?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Impacket-111111?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Wireshark-111111?style=for-the-badge&logo=wireshark&logoColor=39FF14">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/PowerShell-111111?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14">
-  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=39FF14">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&layout=donut&langs_count=10&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&disable_animations=true" height="180" alt="Lenguajes más utilizados"/>
+  <img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" height="180" alt="Racha de contribuciones"/>
 </p>
 
-<h2>📂 Featured Projects</h2>
+## Contacto
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">
-        <a href="https://github.com/n0hupsec/ssh-shield">SSH-SHIELD</a>
-      </h3>
-      <p align="center">
-        SSH brute-force detection and response.
-      </p>
-      <p>
-        Detector de intentos de fuerza bruta SSH con alertas por webhook,
-        bloqueo automático mediante nftables, honeypot SSH y dashboard en vivo.
-      </p>
-      <p align="center">
-        <code>Python</code> <code>Linux</code> <code>nftables</code>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">
-        <a href="https://github.com/n0hupsec/Marketplace-web">MARKETPLACE-WEB</a>
-      </h3>
-      <p align="center">
-        Full-stack application & security auditing.
-      </p>
-      <p>
-        Aplicación full-stack con auditoría y mejoras de seguridad,
-        autenticación JWT, protección frente a SQL injection,
-        rate limiting, Docker y 92 tests automatizados.
-      </p>
-      <p align="center">
-        <code>Angular</code> <code>Spring Boot</code> <code>Docker</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&theme=dark_github&layout=compact&langs_count=6&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" width="49%" alt="Top Languages"/>
-</p>
-
-
-
-<h2 align="center">📡 Connect with me</h2>
-
-<br>
-
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mariodiazd/"><img src="https://img.shields.io/badge/Linkedin-111111?style=for-the-badge&logo=linkedin&logoColor=39FF14"/></a>
-</p>
-
-
+Disponible para conectar en [LinkedIn](https://www.linkedin.com/in/mariodiazd).
