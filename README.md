@@ -1,12 +1,9 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Mario Diaz — Offensive Security · Red Team · Active Directory">
-</p>
+# Mario Diaz
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mariodiazd"><img src="https://img.shields.io/badge/LinkedIn-mariodiazd-161b22?style=flat-square&logo=linkedin&logoColor=39FF14" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Madrid-ES-161b22?style=flat-square" alt="Madrid, España">
-  <img src="https://img.shields.io/badge/Enfoque-Red%20Team-161b22?style=flat-square&labelColor=161b22&color=39FF14" alt="Enfoque: Red Team">
-</p>
+Seguridad ofensiva · Red Team · Active Directory
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mariodiazd-161b22?style=flat-square&logo=linkedin&logoColor=39FF14)](https://www.linkedin.com/in/mariodiazd)
+![Madrid](https://img.shields.io/badge/Madrid-ES-161b22?style=flat-square)
 
 ## Perfil
 
