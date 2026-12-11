@@ -42,8 +42,10 @@ Técnico en ciberseguridad y telecomunicaciones con foco en seguridad ofensiva: 
 
 ## Actividad en GitHub
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&layout=donut&langs_count=10&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&disable_animations=true" alt="Lenguajes más utilizados" align="top"/>
-<img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" alt="Racha de contribuciones" align="top"/>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=n0hupsec&layout=donut&langs_count=10&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9&disable_animations=true" alt="Lenguajes más utilizados"/>
+  <img src="https://streak-stats.demolab.com?user=n0hupsec&theme=dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14" alt="Racha de contribuciones"/>
+</p>
 ## Contacto
 
 Disponible para conectar en [LinkedIn](https://www.linkedin.com/in/mariodiazd).
